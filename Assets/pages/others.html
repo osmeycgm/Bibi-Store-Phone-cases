@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="spa">
+
+<head>
+    <meta charset="UTF-8">
+    <script src="https://kit.fontawesome.com/e5f56fcf51.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="../images/logo.png" type="png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibi Store</title>
+</head>
+
+<body style="font-family: 'Roboto', sans-serif; background-color: black;">
+    <main>
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="../../index.html">BIBI STORE <img src="../images/logo.png"
+                            style="height: 2.5rem;" alt="logo"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                        <ul class="navbar-nav mb-2 mb-lg-0">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Articulos Anime
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="./kny.html">Kimetsu no Yaiba</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="./dbz.html">Dragon Ball Z</a></li>
+                                    <li><a class="dropdown-item" href="./others.html">Otros</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" onclick="PaginaEnConstrucción()"> Sobre
+                                    Nosotros</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                    href="https://universodeanimes.es/secciones/fundas-y-carcasas-de-animes-y-mangas">Blog</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        </ul>
+                        <div class="d-flex justify-content-end">
+                            <a href="https://wa.me/qr/2RCD235NEHKRH1"><button class="btn btn-outline-light px-3 py-0 me-4" type="button"><i
+                                    class="fa-brands fa-whatsapp"></i>Hablemos</button></a>
+                        </div>
+                    </div>
+            </nav>
+            <script>
+                function PaginaEnConstrucción() {
+                    alert("Pagina en Construcción");
+                }
+            </script>
+        </header>
+        <div class="container my-4 justify-content-center">
+            <h3 class="text-center text-light" style=" color: #18be09;">La mejor coleccion de phone cases de anime </h3>
+            <p class="text-light">Descubre nuestra selección de fundas para teléfonos inspiradas en tus personajes
+                favoritos de anime. ¡Protege tu dispositivo con estilo!</p>
+        </div>
+        <section class="container mt-5 space">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-4.jpg" class="d-block w-100" alt="case-4">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Sailor Moon</h5>
+                            <p class="card-text">Funda de silicona con diseño de Sailor Moon, perfecta para los mejores
+                                trucos de magia.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel1" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-8.jpg" class="d-block w-100" alt="case-8">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel1"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel1"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Sailor Moon Rosa</h5>
+                            <p class="card-text">Funda de silicona con diseño de Sailor Moon, perfecta para protegerte
+                                de Sailor.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel2" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-9.jpg" class="d-block w-100" alt="case-9">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel2"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel2"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Baston Sailor</h5>
+                            <p class="card-text">Funda de silicona con diseño de Baston Sailor, perfecta para asesinar
+                                demonios.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script>
+            function mostrarCompraExitosa() {
+                alert("Articulo añadido al carrito con éxito");
+            }
+        </script>
+
+        </section>
+        <section class="container mt-5 space">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel3" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-10.jpg" class="d-block w-100" alt="case-10">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel3"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel3"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Tanjiro Sailor Moon Azul</h5>
+                            <p class="card-text">Funda de silicona con diseño de Sailor Moon Azul, perfecta para los
+                                mejores
+                                trucos de magia.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel4" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-18.jpg" class="d-block w-100" alt="case-18">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel4"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel4"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Goku</h5>
+                            <p class="card-text">Funda de silicona con diseño de Goku, perfecta para proteger el
+                                universo.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel5" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-20.jpg" class="d-block w-100" alt="case-20">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel5"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel5"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Camino del Dragon</h5>
+                            <p class="card-text">Funda de silicona con diseño de camino del dragon..</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script>
+            function mostrarCompraExitosa() {
+                alert("Articulo añadido al carrito con éxito");
+            }
+        </script>
+
+        </section>
+        </section>
+        <section class="container mt-5 space">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel3" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-19.jpg" class="d-block w-100" alt="case-19">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel3"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel3"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Goku Esfera</h5>
+                            <p class="card-text">Funda de silicona con diseño de Goku Esfera, perfecta para los mejores
+                                trucos de defensa.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel4" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/case-21.jpg" class="d-block w-100" alt="case-21">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel4"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel4"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Bolas del Dragon</h5>
+                            <p class="card-text">Funda de silicona con diseño de Bolas del Dragon, perfecta para desear
+                                el universo.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 bg-dark text-light border-light">
+                        <div id="carousel5" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="../images/logo1.jpg" class="d-block w-100" alt="logo1">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel5"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel5"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Funda Nasa Anime</h5>
+                            <p class="card-text">Funda de silicona con diseño de Nasa Anime.</p>
+                            <button class="btn btn-primary w-100 mt-3" onclick="mostrarCompraExitosa()">Añadir al
+                                carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script>
+            function mostrarCompraExitosa() {
+                alert("Articulo añadido al carrito con éxito");
+            }
+        </script>
+
+        </section>
+
+        <div class="bg-dark text-light my-0 styled-div justify-content-center pb-5 pt-2 mt-5">
+            <h1 class="text-center mb-4">También te puede interesar</h1>
+            <div class="container mt-5 space">
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-light border-light">
+                            <a href="./dbz.html"><img src="../images/case-16.jpg" class="d-block w-100" alt="case-16"
+                                    style="cursor:pointer"></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-light border-light">
+                            <a href="./kny.html"><img src="../images/case-11.jpg" class="d-block w-100" alt="case-11"
+                                    style="cursor:pointer"></a>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 bg-dark text-light border-light">
+                            <a href="./dbz.html"><img src="../images/case-19.jpg" class="d-block w-100" alt="case-19"
+                                    style="cursor:pointer"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="bg-dark text-light py-4 container-fluid mt-5">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col text-center">
+                    <h5>¡Síguenos en nuestras redes sociales!</h5>
+                    <div class="row-cols-1 row-cols-md-3 g-4">
+                        <a
+                            href="https://web.facebook.com/p/WuaifuFundas-de-anime-para-celulares-100089241252094/?_rdc=1&_rdr#"><i
+                                class="fa-brands fa-facebook fa-3x" style="color: #ffb700;"></i></a>
+                        <a href="https://www.instagram.com/fundasdanime/"><i class="fa-brands fa-square-instagram fa-3x"
+                                style="color: #ffb700;"></i></a>
+                    </div>
+                </div>
+
+                <div class="col text-center">
+                    <img src="../images/logo.png" alt="logo" style="height: 7rem;">
+                    <h5>BIBI STORE</h5>
+                </div>
+                <div class="col d-flex flex-column align-items-center">
+                    <a href="https://wa.me/qr/2RCD235NEHKRH1" class="text-decoration-none" style="color:#18be09;"><i
+                            class="fa-solid fa-phone mx-3"></i>CONTACTO</a>
+                    <br>
+                    <br>
+                    <a href="https://mail.google.com/mail/u/0/#inbox?compose=new" class="text-decoration-none"
+                        style="color:#18be09;"><i class="fa-solid fa-envelope mx-3"></i>E-MAIL</a>
+                    <br>
+                    <br>
+                    <a href="https://universodeanimes.es/secciones/fundas-y-carcasas-de-animes-y-mangas"
+                        class="text-decoration-none" style="color:#18be09;"><i
+                            class="fa-solid fa-blog mx-3"></i>BLOG</a>
+                </div>
+
+        </footer>
+        <footer>
+            <div class="text-center p-3 text-col" style="background-color: rgba(0, 0, 0, 0.2); color: white;">
+                © 2025 Bibi Store. Todos los derechos reservados.
+            </div>
+        </footer>
+    </main>
+</body>
